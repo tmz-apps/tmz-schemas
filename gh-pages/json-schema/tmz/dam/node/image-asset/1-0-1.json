@@ -280,23 +280,6 @@
     "is_warning": {
       "type": "boolean",
       "description": "When true the image indicates its unsafe"
-    },
-    "warning_confidence": {
-      "type": "number",
-      "default": 0,
-      "description": "The confidence in [0, 1] for indicating the image is a warning"
-    },
-    "warning_ocr_hits": {
-      "type": "array",
-      "items": [
-        {
-          "type": "string",
-          "minLength": 0,
-          "maxLength": 255
-        }
-      ],
-      "additionalProperties": false,
-      "description": "OCR keyword hits"
     }
   },
   "required": [
