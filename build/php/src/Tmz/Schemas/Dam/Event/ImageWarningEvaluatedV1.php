@@ -86,6 +86,11 @@ final class ImageWarningEvaluatedV1 extends AbstractMessage
                 Fb::create('node_ref', T\NodeRefType::create())
                     ->required()
                     ->build(),
+                /*
+                 * When true the evaluation determined the image is a warning.
+                 */
+                Fb::create('is_warning', T\BooleanType::create())
+                    ->build(),
             ],
             self::MIXINS
         );

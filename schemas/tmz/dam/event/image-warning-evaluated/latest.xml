@@ -8,6 +8,9 @@
       <field name="node_ref" type="node-ref" required="true">
         <description>The ImageAsset node whose yellow-banner evaluation finished.</description>
       </field>
+      <field name="is_warning" type="boolean">
+        <description>When true the evaluation determined the image is a warning.</description>
+      </field>
     </fields>
 
     <mixins>

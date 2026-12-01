@@ -146,6 +146,10 @@
       "type": "string",
       "pattern": "^[\\w\\/\\.:-]+$",
       "description": "The ImageAsset node whose yellow-banner evaluation finished."
+    },
+    "is_warning": {
+      "type": "boolean",
+      "description": "When true the evaluation determined the image is a warning."
     }
   },
   "required": [
