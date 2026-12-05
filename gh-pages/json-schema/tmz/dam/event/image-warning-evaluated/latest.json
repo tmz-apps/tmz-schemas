@@ -148,7 +148,7 @@
     },
     "is_warning": {
       "type": "boolean",
-      "description": "When true the evaluation determined the image warns about other images that are unsafe."
+      "description": "When true this image indicates the images associated with it are unsafe."
     }
   },
   "required": [

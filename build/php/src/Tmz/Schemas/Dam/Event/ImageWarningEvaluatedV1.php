@@ -84,7 +84,7 @@ final class ImageWarningEvaluatedV1 extends AbstractMessage
                     ->required()
                     ->build(),
                 /*
-                 * When true the evaluation determined the image warns about other images that are unsafe.
+                 * When true this image indicates the images associated with it are unsafe.
                  */
                 Fb::create('is_warning', T\BooleanType::create())
                     ->build(),

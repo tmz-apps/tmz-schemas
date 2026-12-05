@@ -6,7 +6,7 @@
   <schema id="pbj:tmz:dam:node:image-asset:1-0-1">
     <fields>
       <field name="is_warning" type="boolean">
-        <description>When true the image is a warning about other unsafe images.</description>
+        <description>When true this image indicates the images associated with it are unsafe.</description>
       </field>
     </fields>
 

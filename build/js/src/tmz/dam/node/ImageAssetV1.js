@@ -161,7 +161,7 @@ export default class ImageAssetV1 extends Message {
           .format(Format.HASHTAG)
           .build(),
         /*
-         * When true the image is a warning about other unsafe images.
+         * When true this image indicates the images associated with it are unsafe.
          */
         Fb.create('is_warning', T.BooleanType.create())
           .build(),
