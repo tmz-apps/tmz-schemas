@@ -184,13 +184,12 @@ final class ImageAssetV1 extends AbstractMessage
                 Fb::create('person_refs', T\NodeRefType::create())
                     ->asASet()
                     ->build(),
-
                 Fb::create('hashtags', T\StringType::create())
                     ->asASet()
                     ->format(Format::HASHTAG)
                     ->build(),
                 /*
-                 * When true the image is unsafe
+                 * When true the image is a warning about other unsafe images.
                  */
                 Fb::create('is_warning', T\BooleanType::create())
                     ->build(),

@@ -279,7 +279,7 @@
     },
     "is_warning": {
       "type": "boolean",
-      "description": "When true the image is unsafe"
+      "description": "When true the image is a warning about other unsafe images."
     }
   },
   "required": [

@@ -160,8 +160,7 @@
     },
     "node_ref": {
       "type": "string",
-      "pattern": "^[\\w\\/\\.:-]+$",
-      "description": "The ImageAsset node to run warning detection against."
+      "pattern": "^[\\w\\/\\.:-]+$"
     }
   },
   "required": [

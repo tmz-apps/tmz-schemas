@@ -144,12 +144,11 @@
     },
     "node_ref": {
       "type": "string",
-      "pattern": "^[\\w\\/\\.:-]+$",
-      "description": "The ImageAsset node whose yellow-banner evaluation finished."
+      "pattern": "^[\\w\\/\\.:-]+$"
     },
     "is_warning": {
       "type": "boolean",
-      "description": "When true the evaluation determined the image is a warning."
+      "description": "When true the evaluation determined the image warns about other images that are unsafe."
     }
   },
   "required": [

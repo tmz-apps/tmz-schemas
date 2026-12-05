@@ -106,9 +106,6 @@ final class EvaluateImageWarningV1 extends AbstractMessage
                  */
                 Fb::create('ctx_msg', T\TextType::create())
                     ->build(),
-                /*
-                 * The ImageAsset node to run warning detection against.
-                 */
                 Fb::create('node_ref', T\NodeRefType::create())
                     ->required()
                     ->build(),

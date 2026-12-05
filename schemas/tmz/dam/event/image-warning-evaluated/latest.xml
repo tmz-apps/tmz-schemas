@@ -5,11 +5,9 @@
 
   <schema id="pbj:tmz:dam:event:image-warning-evaluated:1-0-0">
     <fields>
-      <field name="node_ref" type="node-ref" required="true">
-        <description>The ImageAsset node whose yellow-banner evaluation finished.</description>
-      </field>
+      <field name="node_ref" type="node-ref" required="true"/>
       <field name="is_warning" type="boolean">
-        <description>When true the evaluation determined the image is a warning.</description>
+        <description>When true the evaluation determined the image warns about other images that are unsafe.</description>
       </field>
     </fields>
 

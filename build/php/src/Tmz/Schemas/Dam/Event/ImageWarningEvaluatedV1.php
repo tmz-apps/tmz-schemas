@@ -80,14 +80,11 @@ final class ImageWarningEvaluatedV1 extends AbstractMessage
                  */
                 Fb::create('ctx_msg', T\TextType::create())
                     ->build(),
-                /*
-                 * The ImageAsset node whose yellow-banner evaluation finished.
-                 */
                 Fb::create('node_ref', T\NodeRefType::create())
                     ->required()
                     ->build(),
                 /*
-                 * When true the evaluation determined the image is a warning.
+                 * When true the evaluation determined the image warns about other images that are unsafe.
                  */
                 Fb::create('is_warning', T\BooleanType::create())
                     ->build(),
