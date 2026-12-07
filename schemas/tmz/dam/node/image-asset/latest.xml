@@ -3,7 +3,13 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://gdbots.io/pbj/xsd http://gdbots.io/pbj/xsd/schema.xsd">
 
-  <schema id="pbj:tmz:dam:node:image-asset:1-0-0">
+  <schema id="pbj:tmz:dam:node:image-asset:1-0-1">
+    <fields>
+      <field name="is_warning" type="boolean">
+        <description>When true this image indicates the images associated with it are unsafe.</description>
+      </field>
+    </fields>
+
     <mixins>
       <curie-major>gdbots:ncr:mixin:node:v1</curie-major>
       <curie-major>triniti:dam:mixin:asset:v1</curie-major>
@@ -11,7 +17,6 @@
       <curie-major>gdbots:common:mixin:taggable:v1</curie-major>
       <curie-major>gdbots:ncr:mixin:expirable:v1</curie-major>
       <curie-major>triniti:apollo:mixin:has-poll:v1</curie-major>
-      <!--<curie-major>triniti:curator:mixin:teaserable:v1</curie-major>-->
       <curie-major>triniti:people:mixin:has-people:v1</curie-major>
       <curie-major>triniti:taxonomy:mixin:hashtaggable:v1</curie-major>
     </mixins>

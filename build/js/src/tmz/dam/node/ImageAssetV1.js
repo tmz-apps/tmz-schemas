@@ -1,4 +1,4 @@
-// @link https://schemas.tmz.com/json-schema/tmz/dam/node/image-asset/1-0-0.json#
+// @link https://schemas.tmz.com/json-schema/tmz/dam/node/image-asset/1-0-1.json#
 import AssetId from '@triniti/schemas/triniti/dam/AssetId.js';
 import Fb from '@gdbots/pbj/FieldBuilder.js';
 import Format from '@gdbots/pbj/enums/Format.js';
@@ -160,6 +160,11 @@ export default class ImageAssetV1 extends Message {
           .asASet()
           .format(Format.HASHTAG)
           .build(),
+        /*
+         * When true this image indicates the images associated with it are unsafe.
+         */
+        Fb.create('is_warning', T.BooleanType.create())
+          .build(),
       ],
       this.MIXINS,
     );
@@ -167,7 +172,7 @@ export default class ImageAssetV1 extends Message {
 }
 
 const M = ImageAssetV1;
-M.prototype.SCHEMA_ID = M.SCHEMA_ID = 'pbj:tmz:dam:node:image-asset:1-0-0';
+M.prototype.SCHEMA_ID = M.SCHEMA_ID = 'pbj:tmz:dam:node:image-asset:1-0-1';
 M.prototype.SCHEMA_CURIE = M.SCHEMA_CURIE = 'tmz:dam:node:image-asset';
 M.prototype.SCHEMA_CURIE_MAJOR = M.SCHEMA_CURIE_MAJOR = 'tmz:dam:node:image-asset:v1';
 M.prototype.MIXINS = M.MIXINS = [
